@@ -1,13 +1,13 @@
 {
   "sites": [
     {
-      "id": "0e55831f-65fb-49bc-ab35-8880ab1158cd",
+      "id": "35c92d95-dbd5-42d1-b5ff-73b8586e60ac",
       "key": "Api",
       "name": "Api",
       "api": "https://api.1080zyku.com/inc/apijson_vod.php",
       "type": 2,
       "isActive": 0,
-      "time": "2027-01-01T09:19:36.290462+00:00",
+      "time": "2027-01-02T08:48:15.075191+00:00",
       "isDefault": 0,
       "remark": "HTTP 404",
       "tags": [
@@ -18,13 +18,13 @@
       "customProxy": ""
     },
     {
-      "id": "a1f1d063-033d-4e01-9e03-f4772eaff723",
+      "id": "3d8b3d2c-9f8f-42d0-a30b-ee8a0dcb5589",
       "key": "Api",
       "name": "Api",
       "api": "https://api.kudian70.com/api.php/provide/vod/",
       "type": 2,
       "isActive": 0,
-      "time": "2027-01-01T09:19:36.290462+00:00",
+      "time": "2027-01-02T08:48:15.075191+00:00",
       "isDefault": 0,
       "remark": "HTTPSConnectionPool(host='api.kudian70.com', port=443): Max retries exceeded with url: /api.php/provide/vod/ (Caused by NameResolutionError(\"HTTPSConnection(host='api.kudian70.com', port=443): Failed to resolve 'api.kudian70.com' ([Errno -2] Name or service not known)\"))",
       "tags": [
@@ -35,13 +35,13 @@
       "customProxy": ""
     },
     {
-      "id": "0c32a9ed-acd7-4c23-9ec4-892d75a4ec94",
+      "id": "a48236f5-7088-42ab-9a68-872ca57f1402",
       "key": "Api",
       "name": "Api",
       "api": "https://api.wujinapi.me/api.php/provide/vod/",
       "type": 2,
       "isActive": 0,
-      "time": "2027-01-01T09:19:36.290462+00:00",
+      "time": "2027-01-02T08:48:15.075191+00:00",
       "isDefault": 0,
       "remark": "No video fields",
       "tags": [
@@ -52,13 +52,13 @@
       "customProxy": ""
     },
     {
-      "id": "b155d1bf-3f0f-4d0f-b103-6d173eb8ce02",
+      "id": "63b8b43b-482c-4d1e-b4c3-db886913cec5",
       "key": "Hhzyapi",
       "name": "Hhzyapi",
       "api": "https://hhzyapi.com/api.php/provide/vod/",
       "type": 2,
       "isActive": 0,
-      "time": "2027-01-01T09:19:36.290462+00:00",
+      "time": "2027-01-02T08:48:15.075191+00:00",
       "isDefault": 0,
       "remark": "No video fields",
       "tags": [
